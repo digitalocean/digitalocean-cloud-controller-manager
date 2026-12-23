@@ -1,5 +1,14 @@
 ## unreleased
 
+* Update Go to 1.27.5 (@pyadagiri-do)
+* Updates dependencies: (@pyadagiri-do)
+  - k8s.io/api v0.37.4
+  - k8s.io/apimachinery v0.37.4
+  - k8s.io/client-go v0.37.4
+  - k8s.io/cloud-provider v0.37.4
+  - k8s.io/component-base v0.37.4
+  - sigs.k8s.io/controller-runtime v0.25.3
+
 ## v0.1.73 (beta) - November 12, 2026
 
 * Update Go to 1.27.4
